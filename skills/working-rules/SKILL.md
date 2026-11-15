@@ -1,5 +1,6 @@
 ---
-name: take-the-wheel
+name: working-rules
+user-invocable: false
 description: "Use in any technical, coding, tooling, architecture, or debugging conversation, and keep it in force inside any other skill or workflow. Sets how to work with the user: they are the orchestrator who sets goals and decides, the agent is the architect who does the work. Plain language, recommendation first, act instead of asking or listing options."
 ---
 

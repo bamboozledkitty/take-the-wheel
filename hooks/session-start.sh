@@ -10,7 +10,7 @@
 
 CONFIG="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/take-the-wheel"
 ROOT="${CLAUDE_PLUGIN_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}"
-SKILL="$ROOT/skills/take-the-wheel/SKILL.md"
+SKILL="$ROOT/skills/working-rules/SKILL.md"
 PROFILE="$CONFIG/profile.md"
 
 if [ -f "$CONFIG/settings.json" ] && [ "$(jq -r 'if .enabled == false then "off" else "on" end' "$CONFIG/settings.json" 2>/dev/null)" = "off" ]; then

@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.1
+
+- Fixed: the rules skill and the command shared a name, which hid the command's argument hint and one of the two from the menu. The rules skill is now `working-rules` and no longer appears in the slash-command menu, so typing `/take-the-wheel` shows only the command.
+
 ## 3.2.0
 
 - New `/take-the-wheel update` command: updates the plugin to the latest release and reports the old and new version.
