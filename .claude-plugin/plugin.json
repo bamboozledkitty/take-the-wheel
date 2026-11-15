@@ -1,0 +1,16 @@
+{
+  "name": "orchestrator-mode",
+  "description": "You orchestrate, the agent architects and builds. Loads plain-language, decide-and-report working rules into every session and after every summary, tailored by a short profile of your expertise. /orchestrator on|off|setup|status.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Keith Vaz"
+  },
+  "license": "MIT",
+  "keywords": [
+    "orchestrator",
+    "non-engineers",
+    "communication",
+    "autonomy",
+    "plain-language"
+  ]
+}

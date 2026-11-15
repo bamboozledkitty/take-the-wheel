@@ -1,0 +1,13 @@
+{
+  "name": "orchestrator-mode",
+  "description": "Orchestrator mode for Claude Code",
+  "owner": {
+    "name": "Keith Vaz"
+  },
+  "plugins": [
+    {
+      "name": "orchestrator-mode",
+      "source": "./"
+    }
+  ]
+}
