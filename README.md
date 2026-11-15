@@ -42,7 +42,8 @@ Then run `/take-the-wheel setup` once. It asks a few questions about your role a
 | `/take-the-wheel setup` | Records your role and the fields you know well |
 | `/take-the-wheel on` | Turns the mode on for this and future sessions |
 | `/take-the-wheel off` | Turns the mode off for this and future sessions |
-| `/take-the-wheel status` | Shows whether the mode is on and whether a profile exists |
+| `/take-the-wheel update` | Updates the plugin to the latest release |
+| `/take-the-wheel status` | Shows whether the mode is on, whether a profile exists, and the installed version |
 
 ## Why a plugin and not just a skill
 
@@ -60,6 +61,10 @@ To use the same profile on another machine, copy `profile.md` there.
 ## Requirements
 
 Claude Code on macOS or Linux, with `jq` installed.
+
+## Updating
+
+Run `/take-the-wheel update`, or `claude plugin update take-the-wheel@take-the-wheel` in a terminal. Changes apply from the next session. See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 
 ## Uninstall
 
