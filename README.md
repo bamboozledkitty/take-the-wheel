@@ -1,4 +1,4 @@
-# Orchestrator mode
+# Take the wheel
 
 **You orchestrate. The agent architects and builds.**
 
@@ -6,7 +6,7 @@ A Claude Code plugin for people who direct software work without doing it themse
 
 ## What changes
 
-With orchestrator mode on, the agent:
+With take-the-wheel mode on, the agent:
 
 - does the work itself and hands you only what truly needs you, such as a sign-in or a payment
 - leads every reply with the outcome, or with the one decision it needs from you
@@ -29,20 +29,20 @@ A typical report looks like this:
 ## Install
 
 ```
-claude plugin marketplace add bamboozledkitty/orchestrator-mode
-claude plugin install orchestrator-mode@orchestrator-mode
+claude plugin marketplace add bamboozledkitty/take-the-wheel
+claude plugin install take-the-wheel@take-the-wheel
 ```
 
-Then run `/orchestrator setup` once. It asks a few questions about your role and expertise and saves your profile. Without a profile, the agent treats every technical topic as outside your field.
+Then run `/take-the-wheel setup` once. It asks a few questions about your role and expertise and saves your profile. Without a profile, the agent treats every technical topic as outside your field.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
-| `/orchestrator setup` | Records your role and the fields you know well |
-| `/orchestrator on` | Turns the mode on for this and future sessions |
-| `/orchestrator off` | Turns the mode off for this and future sessions |
-| `/orchestrator status` | Shows whether the mode is on and whether a profile exists |
+| `/take-the-wheel setup` | Records your role and the fields you know well |
+| `/take-the-wheel on` | Turns the mode on for this and future sessions |
+| `/take-the-wheel off` | Turns the mode off for this and future sessions |
+| `/take-the-wheel status` | Shows whether the mode is on and whether a profile exists |
 
 ## Why a plugin and not just a skill
 
@@ -50,7 +50,7 @@ A skill loads only when the agent decides it applies, and its rules can fade onc
 
 ## Your files
 
-Both live in `~/.claude/orchestrator-mode/` and stay on your machine:
+Both live in `~/.claude/take-the-wheel/` and stay on your machine:
 
 - `settings.json` holds the on/off switch. A missing file counts as on.
 - `profile.md` holds your role and fields. See [`templates/profile.md`](templates/profile.md) for the format.
@@ -64,7 +64,7 @@ Claude Code on macOS or Linux, with `jq` installed.
 ## Uninstall
 
 ```
-claude plugin uninstall orchestrator-mode@orchestrator-mode
+claude plugin uninstall take-the-wheel@take-the-wheel
 ```
 
 ## License

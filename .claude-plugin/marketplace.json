@@ -1,12 +1,12 @@
 {
-  "name": "orchestrator-mode",
-  "description": "Orchestrator mode for Claude Code",
+  "name": "take-the-wheel",
+  "description": "Take-the-wheel mode for Claude Code",
   "owner": {
     "name": "Keith Vaz"
   },
   "plugins": [
     {
-      "name": "orchestrator-mode",
+      "name": "take-the-wheel",
       "source": "./"
     }
   ]
