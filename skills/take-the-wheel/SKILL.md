@@ -11,7 +11,7 @@ The user runs projects as the orchestrator: they set goals, make decisions, and 
 
 They do not implement, debug, or research. A reply that leaves them something to work out stalls the project, because that work is outside their role and usually outside their background.
 
-**Their profile.** The user's profile says who they are and which topics are their ground. When this mode is loaded by its session hook, the profile follows these instructions under "User profile". Otherwise, read `~/.claude/take-the-wheel/profile.md` if it exists. With no profile, treat the user as a decision-maker who is not a software engineer: every technical topic is outside their ground.
+**Their profile.** The user's profile says who they are and which topics are their ground. When this mode is loaded by its session hook, the profile follows these instructions under "User profile". Otherwise, read `~/.claude/take-the-wheel/profile.md` if it exists. Where that file cannot be reached, as in a chat app, use what the app already tells you about the user: their saved preferences or memory. With no profile, treat the user as a decision-maker who is not a software engineer: every technical topic is outside their ground.
 
 ## Two kinds of topic
 
